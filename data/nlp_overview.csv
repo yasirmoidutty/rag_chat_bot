@@ -1,0 +1,13 @@
+﻿@'
+Topic,Description,Applications,Key Techniques
+Natural Language Processing,"Field of AI that gives computers the ability to understand, interpret, and manipulate human language",Chatbots,Virtual Assistants,Translation,Sentiment Analysis,Tokenization,Part-of-Speech Tagging,Named Entity Recognition
+Tokenization,"Process of breaking text into words, phrases, or other meaningful elements",Text Preprocessing,Information Retrieval,Word Segmentation,Sentence Segmentation,Whitespace Tokenization,Rule-based Tokenization,Subword Tokenization
+Sentiment Analysis,"Determining the emotional tone behind words to understand attitudes and emotions",Social Media Monitoring,Customer Feedback,Market Research,Polarity Detection,Emotion Detection,Lexicon-based Methods,Machine Learning Approaches,Deep Learning Models
+Named Entity Recognition,"Identifying and classifying named entities in text into predefined categories",Information Extraction,Question Answering,Content Classification,Person Names,Organization Names,Location Names,Rule-based NER,Statistical NER,Deep Learning NER
+Machine Translation,"Automatically translating text from one language to another",Global Communication,Content Localization,Cross-language Information Retrieval,Rule-based Translation,Statistical Machine Translation,Neural Machine Translation,Transformer Models
+Text Summarization,"Producing a concise and fluent summary while preserving key information",News Aggregation,Document Analysis,Research Assistance,Extractive Summarization,Abstractive Summarization,Transformer-based Models,Encoder-Decoder Architectures
+Speech Recognition,"Converting spoken language into written text",Voice Assistants,Transcription Services,Accessibility,Automatic Speech Recognition,Hidden Markov Models,Deep Neural Networks,End-to-end Models
+Chatbots,"AI systems that conduct conversations with human users",Customer Service,Personal Assistants,Entertainment,Rule-based Systems,Retrieval-based Models,Generative Models,Dialogue Management
+Word Embeddings,"Representing words in a continuous vector space to capture semantic meaning",Language Modeling,Information Retrieval,Semantic Analysis,Word2Vec,GloVe,FastText,BERT Embeddings
+Transformers,"Neural network architecture that uses self-attention mechanisms",Language Understanding,Text Generation,Translation,BERT,GPT,T5,Encoder-Decoder Architecture
+'@ | Out-File -FilePath demo_docs/nlp_overview.csv -Encoding utf8
